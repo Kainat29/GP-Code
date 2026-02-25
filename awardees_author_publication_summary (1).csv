@@ -1,0 +1,596 @@
+Authors,Q1,Q2,Q3,Q4,A+,A,B,C,BOOK,PATENT
+A. Blaauw Gerrit,0,6,4,3,2,0,0,0,0,5
+A. Gosling James,0,0,0,1,0,0,0,0,0,29
+A. Lebedev Sergey,1,8,7,15,0,0,0,0,0,1
+A. Lyapunov Alexey,1,0,1,0,0,0,0,0,0,0
+A. Mead Carver,2,7,11,7,1,0,0,1,0,41
+A. Patterson David,5,7,1,11,5,3,0,6,2,0
+A. Petri Carl,0,4,0,4,0,1,0,0,0,0
+A. R. Hoare C.,0,0,0,2,0,0,1,0,0,0
+A.J. Robin Milner,0,1,1,7,0,0,0,0,0,0
+Aashay Shringarpure,0,0,0,1,1,1,1,1,0,0
+Abtin Rahimian,0,1,0,1,0,0,1,0,0,0
+Adam Bertsch,0,0,0,1,0,0,0,1,0,0
+Adi Shamir,23,10,8,18,22,18,4,5,0,12
+Adolfo G. Eguiluz,4,14,14,6,0,0,2,0,0,0
+Adrien Leblanc,2,2,4,15,3,1,0,0,0,1
+Aggarwal J.K.,26,15,6,19,7,4,2,0,1,0
+Akinori Yamanaka,10,2,5,14,1,4,2,0,0,0
+Akira Nukada,0,8,8,9,6,4,3,1,0,0
+Alan Kay,17,55,43,87,9,4,0,4,16,11
+Alessandro Curioni,25,39,41,47,1,5,2,1,1,8
+Alex Aiken,6,24,4,8,24,18,4,20,0,2
+Alexandros Nikolaos Ziogas,1,2,0,2,0,0,0,2,0,0
+Alfred Aho,106,96,98,284,7,10,1,6,77,293
+Alfred Z. Spector,3,4,0,10,1,0,0,0,1,61
+Allen Frances,3,7,4,9,1,2,0,1,0,0
+Amir Pnueli,15,30,23,89,31,20,8,5,6,0
+Amnon Naamad,2,3,2,3,1,0,0,0,0,3
+Andrew Birrell,11,19,8,16,6,3,2,1,5,3
+Andrew Chi-Chih Yao,16,5,5,14,5,5,0,0,0,0
+Andrew Myers,52,27,26,49,20,7,1,5,0,2
+Andrew Wilson,19,27,16,28,1,4,0,2,4,8
+Angelov Angel,0,2,2,29,0,0,0,0,0,19
+Anton Kozhevnikov,1,0,0,1,0,0,1,0,0,0
+Aparna Chandramowlishwaran,37,41,56,291,8,10,1,3,3,5
+Aron Trauring,0,0,1,1,0,0,0,0,0,0
+Atsushi Oshiyama,217,125,115,288,3,0,0,37,1,37
+Atsushi Suenaga,7,2,11,4,0,1,0,2,0,0
+Atsuya Uno,2,0,6,8,5,1,2,1,0,0
+Avi Wigderson,49,105,47,122,43,38,7,26,6,3
+Axel Huebl,8,12,10,52,0,5,0,2,0,0
+B. Furber Stephen,8,8,4,6,7,10,0,2,1,3
+Babak Hejazialhosseini,119,144,181,321,2,2,3,3,6,14
+Barbara J.H. Liskov,3,1,0,5,0,0,0,0,0,1
+Barbara Liskov,15,37,11,70,29,27,6,6,3,15
+Bell Gordon,22,16,18,43,1,0,1,2,1,6
+Bernhard Schommer,0,2,1,4,0,0,0,0,0,0
+Bertino Elisa,31,36,81,64,46,28,13,11,6,0
+Bertrand Meyer,7,33,19,56,6,11,0,0,5,3
+Beth Keser,12,9,4,10,1,3,1,0,3,1
+Bhargava Bharat,12,30,16,103,16,30,2,6,3,1
+Bikash Kanungo,3,1,6,6,0,0,0,1,0,0
+Bing Dang,29,10,25,36,2,1,2,3,0,124
+Bingwei Chen,11,17,13,56,0,1,1,1,2,0
+Bjarne Stroustrup,29,60,34,191,19,14,2,6,16,0
+Bloch Erich,6,10,11,36,1,0,0,0,6,13
+Bowyer Kevin,72,90,75,145,27,47,7,5,14,2
+Bradley N Miller,1,2,3,5,0,0,0,2,2,3
+Brannon Batson,1,3,1,3,2,2,0,1,0,5
+Brian Behlendorf,2,3,0,6,0,0,1,0,0,0
+Brian E. Granger,3,11,6,16,1,0,0,0,1,0
+Brian Towles,3,9,2,8,9,3,0,2,2,1
+Brinch Hansen Per,9,38,7,31,0,2,0,0,2,1
+Bronis R. De Supinski,5,6,4,16,7,1,4,9,0,0
+Bruce Croft W.,11,14,51,38,13,81,4,11,4,1
+Bruce Nelson,29,43,44,202,3,8,1,0,16,39
+Bruno Barras,5,10,3,19,2,4,0,0,2,0
+Buchholz Werner,2,16,8,57,2,0,0,1,0,13
+Burstall Rod,7,12,3,34,4,11,4,3,2,0
+Butler W. Lampson,8,17,10,32,5,7,2,1,2,15
+Byounghak Lee,12,5,8,8,0,0,1,0,0,0
+C. Engelbart Douglas,2,9,6,19,5,7,1,2,5,24
+C. Moisil Grigore,0,11,0,51,0,0,0,0,0,0
+CHRISTOS HARILAOS PAPADIMITRIOU,0,0,0,1,0,0,0,0,0,0
+Camenisch Jan,19,39,18,77,34,14,4,13,12,49
+Carol Willing,0,2,0,3,0,0,0,0,2,0
+Catmull Edwin,1,8,2,8,1,0,0,1,0,1
+Chandrasekhar Nair,4,9,17,24,0,0,0,0,0,24
+Chao Yang,53,54,46,84,2,0,1,7,0,1
+Charles P. Thacker,1,4,2,5,2,4,0,1,0,28
+Chen Hsinchun,25,20,22,22,2,5,0,2,2,0
+Chen Wen-Tsuen,14,15,8,29,7,11,4,3,0,0
+Chenggang Zhou,22,12,24,38,0,0,0,0,0,1
+Chetan Murthy,1,2,1,14,2,2,0,0,2,7
+Chillarege Ram,2,10,6,15,5,10,3,0,1,1
+Christelle Piechurski,0,0,0,2,0,1,0,0,0,0
+Christine Paulin-Mohring,5,15,8,43,7,8,4,1,4,0
+Christoph W Ueberhuber,2,24,10,36,6,5,1,2,4,0
+Christos Papadimitriou,75,80,88,143,27,27,3,37,4,1
+Chu Guo,46,71,81,155,5,6,0,4,0,34
+Chu Wesley,18,28,22,60,17,31,8,3,1,8
+Chuan-Seng Tan,2,1,1,3,0,0,0,1,1,1
+Cliff Skolnick,46,62,58,135,1,0,0,6,2,6
+Cliff Young,2,17,1,8,3,7,0,5,1,0
+Cocke John,7,9,8,19,0,2,1,1,1,30
+"Conghui He,",2,1,2,5,2,1,1,2,1,0
+Conway Lynn,6,15,6,32,4,6,2,1,12,5
+Costas Bekas,1,5,1,4,0,1,0,1,1,0
+Cousot Patrick,6,54,13,68,21,21,6,1,9,1
+Cousot Radhia,4,26,7,38,16,14,4,1,8,0
+D. Gligor Virgil,10,15,12,30,29,24,4,1,5,13
+D. Jones Neil,15,36,30,83,25,16,3,2,11,0
+D. Mills Harlan,7,21,4,410,3,5,0,3,8,0
+DEBORAH ESTRIN,29,31,46,75,23,19,1,32,1,0
+Dahl Ole-Johan,3,9,0,3,1,2,0,0,2,0
+Daisuke Takahashi,34,78,41,52,3,8,7,5,4,97
+"Dajia Peng,",0,1,0,0,0,0,0,1,0,0
+Damián Avila,1,2,1,6,0,0,0,0,2,0
+Daniel Bobrow,24,31,16,130,7,5,3,4,9,3
+Daniel S. Bricklin,0,1,0,0,0,0,0,0,0,4
+Daphne Koller,37,42,49,150,12,2,0,2,16,35
+Darema Frederica,1,11,7,8,6,12,1,1,0,0
+Dave Thomson,0,4,1,11,0,0,0,0,0,1
+David A Patterson,53,58,46,136,20,13,1,17,8,6
+David A. Nichols,10,15,40,85,0,1,3,3,6,27
+David B. Kirk,83,135,133,221,12,12,0,1,13,124
+David Cock,1,17,2,13,4,5,1,6,0,0
+David DeWitt,56,88,57,200,29,18,7,13,20,37
+David F Richards,7,5,5,5,0,0,0,1,1,0
+David H Bailey,17,53,16,105,6,7,4,3,6,0
+David Harel,17,21,11,21,12,11,1,2,3,1
+David M. Blei,28,32,7,45,9,7,2,4,4,1
+David Maltz,12,38,19,57,12,3,1,7,0,20
+David Robinson,25,45,33,101,3,0,0,3,4,14
+David Rogers,50,43,54,109,0,1,2,7,6,24
+David Shaw,23,16,10,40,0,0,2,14,0,13
+Demetri Terzopoulos,44,32,23,30,16,16,5,9,2,2
+"Denghui Lu,",0,1,1,5,0,1,0,0,0,0
+Denis Zorin,13,31,12,34,14,14,6,3,0,4
+Dennis Jack,25,70,31,136,15,14,5,1,4,41
+Dexun Chen,31,117,94,298,8,14,5,8,0,10
+Dhairya Malhotra,0,0,0,1,0,0,1,0,0,0
+Dhammika Elkaduwe,1,6,1,7,3,1,0,2,0,0
+Dharmendra Modha,5,12,9,16,5,6,0,3,0,30
+Diego Rossinelli,5,6,2,8,0,0,1,1,0,0
+Dimitry Fedosov,0,1,0,0,0,0,0,0,0,0
+Diuxian Liu,0,0,0,0,0,0,0,0,0,3
+Don E. Maxwell,0,0,0,0,0,0,1,0,0,0
+Donald M. Nicholson,2,0,4,1,0,0,1,0,0,2
+Dong Chen,26,34,38,49,0,0,1,7,0,1
+Doug John Ierardi,0,3,4,9,0,0,0,0,0,1
+Douglas Engelbart,2,13,10,40,2,8,2,3,6,23
+E. Allen Emerson,10,16,23,23,11,18,5,2,12,0
+E. Grady Booch,76,82,54,179,9,6,10,6,6,25
+E. Kahn Robert,5,8,5,15,4,2,0,1,3,1
+E. Knuth Donald,49,101,27,86,4,1,0,0,7,5
+E. Kurtz Thomas,0,12,5,30,0,1,2,0,1,1
+EVA TARDOS,8,5,6,9,7,1,0,3,1,0
+Edmond Chow,16,15,17,36,4,3,2,3,2,2
+Edmund M. Clarke,12,15,29,85,23,15,4,6,7,0
+Edouard Bugnion,3,4,14,30,1,1,1,2,4,10
+Eduardo Francisco D'Azevedo,5,24,19,115,0,0,0,0,0,4
+Edward Feigenbaum,15,18,14,95,2,4,0,4,38,0
+Edward Sutherland Ivan,0,4,0,6,0,0,0,0,0,0
+Edwin Catmull,1,8,4,13,1,0,0,1,1,1
+Elizabeth (Betty) Snyder-Holberton Frances,0,0,2,6,1,1,0,0,3,0
+Ellen Wang,4,8,12,18,0,0,0,0,0,0
+Ephraim Suhir,18,31,36,70,25,12,1,0,12,28
+Eric A. Brewer,12,20,10,54,12,13,1,8,0,2
+Eric Bina,0,0,0,4,0,0,1,0,0,0
+Erich Gamma,28,61,11,130,2,3,0,0,9,3
+Erich Strohmaier,7,14,16,35,5,4,2,3,0,2
+Erik W. Draeger,6,1,2,2,0,1,1,1,0,0
+Estrin Gerald,6,18,5,22,4,13,1,6,0,2
+Evans David,89,73,68,99,0,0,0,6,14,30
+F. Clippinger Richard,0,1,1,6,3,0,0,0,0,0
+F. Felzenszwalb Pedro,12,11,6,21,7,4,0,1,0,0
+FRANK THOMSON,10,11,12,49,9,3,0,4,8,12
+Fagin Ronald,32,35,35,82,18,17,2,19,2,14
+"Fang (Nancy) Li,",19,28,12,44,1,0,2,2,0,0
+Feigenbaum Edward,21,43,36,141,4,8,1,4,70,1
+Felleisen Matthias,0,2,1,2,3,0,0,1,1,0
+Feng Tse-yun,7,13,1,17,3,2,2,2,1,1
+Fernando J. Corbato,40,84,57,177,11,2,1,6,7,53
+Fernando Pérez,21,25,20,33,5,1,0,0,2,2
+Ferrari Elena,24,27,58,33,15,17,4,5,6,0
+France Boillod-Cerneaux,0,2,0,2,0,3,0,1,0,0
+Frances E. Allen,3,7,4,10,1,2,0,1,0,0
+Francois Gygi,28,25,24,11,2,3,1,3,1,0
+Frank Codd Edgar,3,0,0,2,0,0,0,0,0,0
+Frans Kaashoek,7,22,6,22,0,0,0,0,1,1
+Franz Franchetti,4,9,1,10,4,7,1,4,0,0
+Franz Michael,115,183,206,236,3,6,2,9,16,27
+Frederick H Streitz,6,4,3,3,2,0,1,2,0,0
+Frederick P. Brooks,4,5,4,12,1,4,1,5,1,1
+Freeman Herbert,15,30,12,58,11,11,2,1,9,17
+Fristacky Norbert,0,3,2,4,1,1,0,0,0,0
+G. Bourbakis Nikolaos,7,29,5,20,6,8,3,1,3,0
+Gara Alan,3,4,17,29,3,3,4,3,1,52
+Garcia-Luna-Aceves Jose,15,27,11,19,14,9,2,2,2,23
+Gehrke Johannes,8,11,14,12,24,5,2,19,2,3
+Geoffrey Hinton,35,54,82,61,13,22,8,5,7,8
+George Biros,11,15,5,7,3,1,3,5,0,0
+George Karniadakis,37,102,48,48,5,3,1,7,4,3
+Georgiev Iliev Lubomir,0,0,2,3,0,0,0,0,0,0
+Gerald C. Combs,6,0,0,2,0,0,0,1,1,0
+Gerard J. Holzmann,2,8,3,10,9,6,0,0,1,1
+Gerard P Huet,0,2,0,4,0,0,0,0,1,0
+Gerhard Klimeck,0,1,23,16,0,0,0,0,0,0
+Gernot Heiser,58,52,48,134,4,7,1,5,9,48
+Gerwin Klein,9,51,20,61,17,11,3,9,6,0
+Ghafoor Arif,20,22,12,36,14,17,9,12,5,0
+Ghosh Sumit,36,62,22,53,8,17,1,3,5,0
+Gonzalo Alvarez,41,78,60,163,3,2,1,3,5,1
+Gordon Bell C.,8,14,9,41,3,1,0,3,2,1
+Gourab Panigrahi,0,2,0,0,0,0,0,1,0,0
+Govindaraju Venu,23,13,8,26,15,8,0,2,2,1
+Grandison Tyrone,3,16,13,20,4,11,2,3,1,4
+Greg Adams,7,31,40,58,4,9,2,0,3,7
+Gregory Brown,91,181,104,224,2,2,2,3,7,94
+Gruska Jozef,1,9,14,24,6,0,3,0,3,0
+Guangwen Yang,39,45,38,91,16,30,8,6,0,1
+Gyan Bhanot,5,23,22,26,1,4,2,2,2,1
+H. Bridge William,0,1,1,0,0,0,0,0,1,9
+H. Liskov Barbara,5,7,2,9,5,2,0,1,0,0
+H. Sequin Carlo,10,21,27,59,10,20,5,1,6,8
+H. Spafford Eugene,7,10,4,30,5,3,4,2,1,3
+H. Ware Willis,3,21,7,72,2,2,0,0,3,0
+Hagi Lachover,1,2,1,0,0,0,0,0,0,0
+Han Jiawei,30,56,91,160,53,62,12,14,5,1
+"Han Wang,",90,77,81,169,1,2,0,8,0,3
+Hans-J. Boehm,7,24,16,39,12,9,1,4,1,0
+Haohuan Fu,30,10,11,13,2,7,2,5,0,0
+"Haohuan Fu,",31,22,12,42,5,12,3,3,1,0
+Hari Balakrishnan,25,48,68,139,63,39,7,75,3,37
+Harvey Tuch,0,6,2,8,2,2,0,1,0,35
+Heliang Huang,0,10,3,9,1,3,0,2,0,0
+Henri Vincenti,11,6,7,20,2,3,0,0,0,0
+Hoare C.A.R.,40,63,50,188,11,7,3,0,9,1
+Hoare Tony,10,17,11,48,3,4,1,2,4,0
+Hongtao You,0,0,1,4,0,0,1,0,0,1
+Hongzhang Shan,2,5,3,18,5,4,2,2,0,0
+Hopcroft John,32,47,33,138,16,14,2,3,20,1
+Horejs Jiri,1,1,12,5,0,0,0,0,0,0
+Horst D Simon,18,35,21,74,13,8,3,5,0,0
+Hosaka Mamoru,5,6,27,12,3,0,0,2,0,1
+Huarong Chen,0,5,3,1,0,0,0,1,0,0
+Hugo Herbelin,8,24,10,28,8,7,0,0,1,0
+Hui-I Hsiao,5,4,2,6,2,4,2,2,0,22
+Ichikawa Tadao,19,11,22,21,6,11,5,8,3,4
+Ilya Lashuk,0,2,2,6,0,0,2,1,0,0
+Ivan Sutherland,15,22,7,36,6,4,0,2,1,10
+J Strother Moore,17,41,11,71,7,13,0,2,3,2
+J. Culler Glen,1,4,1,14,2,1,0,0,0,5
+J. Dally William,11,38,9,20,16,14,2,6,1,32
+J. McCluskey Edward,20,77,33,137,46,45,5,11,0,3
+J. Smith Burton,0,6,4,18,1,1,0,1,0,4
+J.P. Grossman,7,15,23,40,11,9,0,6,2,3
+J.P. Tsai Jeffrey,2,8,4,15,3,10,3,3,0,0
+JEFFREY ADGATE DEAN,0,0,0,1,0,0,0,0,0,49
+Jack Dongarra,40,48,53,80,10,14,6,12,7,0
+Jacques-Henri Jourdan,3,10,4,26,3,5,0,1,7,0
+Jain Anil,65,40,28,67,21,42,7,2,5,22
+James C. Sexton,0,3,6,9,1,5,2,2,0,1
+James Gosling,10,17,15,43,4,5,1,1,13,41
+James N Glosli,8,8,15,12,2,0,1,3,1,0
+Jason Grout,1,10,1,18,0,0,0,0,2,0
+Jayant Haritsa,13,25,14,34,22,23,3,6,1,1
+Jean Jennings Bartik Betty,3,1,1,15,0,0,0,0,0,0
+Jean-Baptiste Tristan,0,12,5,15,8,1,1,3,0,8
+Jean-Christophe Filliâtre,4,17,12,40,8,11,5,0,1,0
+Jeff Rulifson,1,0,0,2,0,0,0,0,0,0
+Jeffrey A Dean,2,13,10,26,0,0,0,0,3,41
+Jeffrey F Naughton,23,8,16,30,30,8,5,19,2,18
+Jeffrey Kuskin,1,4,0,4,0,0,0,3,2,21
+Jeffrey M. Larkin,0,0,0,2,0,0,1,0,0,0
+Jeffrey S Vetter,12,8,10,25,13,9,5,6,3,1
+Jeffrey Ullman,41,39,21,32,29,14,4,12,6,1
+Jeremy Meredith,1,7,2,12,0,1,2,1,0,0
+Jeremy Sugerman,1,3,5,3,2,1,0,1,0,0
+Jessica Hamrick,0,6,7,17,2,2,0,3,2,0
+"Jiawei Song,",12,14,13,36,4,5,0,3,0,3
+Jim Gray,13,15,16,19,4,13,1,4,4,1
+Jitendra Malik,21,21,13,12,37,14,4,24,0,0
+John (Jack) Good Irving,19,34,18,67,0,4,0,0,5,0
+John A. Gunnels,0,4,8,11,2,1,1,2,0,0
+John Duimovich,1,1,0,4,2,2,0,0,0,5
+John Gunnels,4,7,8,22,3,1,3,6,0,7
+John H. Howard,9,14,10,68,10,5,1,2,4,92
+John K Ousterhout,5,20,8,32,9,8,1,4,4,0
+John L. Hennessy,102,153,259,261,2,4,0,7,8,13
+John L. Klepeis,5,7,5,13,2,2,1,2,14,1
+John M. Chambers,14,19,16,36,3,6,0,0,4,22
+John M. Levesque,0,5,1,6,0,1,0,0,0,0
+John Salmon,9,46,31,35,4,7,1,5,5,24
+John T Riedl,0,3,5,5,2,4,0,1,0,6
+John Weigand,4,19,3,45,3,0,0,0,0,17
+Jon Kleinberg,15,5,6,10,9,11,1,11,1,1
+Jonathan Frederic,0,4,1,6,0,0,0,0,2,1
+Jonathan L Herlocker,2,1,3,3,2,4,1,3,0,1
+Joseph A Insley,4,2,1,7,5,1,1,5,0,0
+Joseph A Konstan,11,31,30,43,17,22,4,19,0,6
+Joseph A. Bank,0,0,1,1,1,0,0,4,0,1
+Joseph Sifakis,11,42,28,55,8,24,5,5,5,0
+Juan Meza,10,20,31,85,3,0,3,2,2,0
+Judea Pearl,20,16,12,49,2,6,0,0,3,1
+Juergen Lorenz,4,10,8,52,1,1,1,2,0,3
+Julian Jones,56,75,92,189,6,4,4,5,8,22
+"June Andronick,",4,16,8,20,5,4,1,5,0,0
+Junichi Iwata,2,2,4,13,0,0,0,0,0,5
+Junichiro Makino,66,77,37,35,11,21,10,7,2,0
+Juris Hartmanis,35,53,35,147,32,15,8,1,10,2
+K. Das Sajal,82,107,78,94,53,91,11,18,9,1
+Kai Engelhardt,5,7,5,30,3,5,0,3,4,29
+Kalmar Laszlo,7,27,16,57,1,2,1,0,2,0
+Kalyan Kumaran,0,2,0,2,1,0,3,1,1,0
+Kathryn S. McKinley,14,65,20,86,36,23,3,35,0,7
+Katsuyuki Sakuma,20,7,12,17,3,0,2,0,0,43
+Kazuo Minami,28,21,65,64,1,4,1,0,0,3
+Keigo Nitadori,8,4,0,8,1,3,2,1,0,0
+Keith Bostic,3,7,1,8,1,4,0,2,0,1
+Kenji Yasuoka,15,8,34,40,1,2,4,3,0,1
+Kenneth M. Mackenzie,3,2,1,10,0,1,1,1,0,5
+Kevin Elphinstone,4,13,8,24,12,4,4,13,0,1
+Kevin Gott,2,4,3,8,1,3,0,1,0,0
+Kevin Haaland,104,36,18,129,2,4,0,6,11,69
+Kevin J. Bowers,3,3,2,6,0,0,0,0,0,5
+Kilinski Antoni,0,0,1,4,0,0,0,0,0,1
+Kim Kane,1,2,0,3,1,2,1,0,0,0
+Kiyoshi Oguri,0,9,7,33,4,10,2,3,0,2
+Kopetz Hermann,11,20,24,57,28,17,10,4,0,5
+Kozma Laszlo,3,3,0,1,0,0,0,0,0,3
+Kresten Lindorff-Larsen,9,5,10,12,1,0,0,2,0,0
+Kristen Nygaard,6,20,14,45,5,6,0,2,1,0
+Kuan-Neng Chen,44,20,60,93,11,2,3,1,3,64
+Kuck David,10,19,10,17,3,6,0,7,2,4
+Kyle J Caspersen,1,1,0,0,0,0,1,1,0,0
+Kyle Kelley,5,9,3,16,1,0,0,2,2,0
+L Peter Deutsch,3,14,2,15,5,5,1,0,1,2
+L. Hennessy John,8,32,19,82,10,4,0,2,3,2
+L. Schatz Vernon,2,0,0,0,0,0,0,0,0,3
+L. Scott Steven,8,5,0,22,1,4,0,1,1,15
+L. Seitz Charles,6,13,5,49,4,8,0,2,7,11
+L. Thompson Ken,40,70,68,143,0,0,0,4,8,11
+Lamport Leslie,64,222,127,320,28,34,10,6,29,66
+Lampson Butler,38,21,21,33,0,0,0,2,4,10
+Lanning Wang,3,8,6,14,1,0,2,2,0,0
+Larry M Masinter,0,1,0,2,0,2,0,0,0,0
+Larry Page,7,23,29,50,7,1,0,0,9,6
+Laura Haas,28,24,29,73,12,8,2,7,1,8
+Lee R Gordon,0,0,0,2,0,0,0,0,0,0
+Leonard M. Adleman,4,16,7,20,12,5,0,1,2,2
+Leopold Grinberg,5,12,4,5,2,1,1,3,0,0
+Leslie Lamport,24,74,35,96,16,22,6,1,5,20
+Leslie Valiant,21,13,9,30,10,16,3,0,3,3
+Lin Gan,81,79,73,182,4,2,1,8,2,22
+Lin Lin,66,86,60,125,0,2,0,4,2,2
+Lin-Wang Wang,50,27,65,44,1,1,1,0,1,0
+Linfeng Zhang,29,22,30,26,1,5,1,3,0,0
+Liu Ling,46,73,55,137,6,17,1,5,0,1
+Logan Moon,0,0,0,1,0,0,1,0,0,0
+Luca Cardelli,20,105,43,139,21,35,4,5,15,3
+Luca Fedeli,9,12,39,33,1,3,0,0,1,2
+Luqi,3,17,7,54,5,8,2,2,0,0
+M. Bolle Ruud,11,14,3,18,8,7,2,0,0,0
+M. Denneau Monty,1,0,1,1,0,0,1,0,0,7
+M. Glushkov Victor,1,0,0,1,0,0,0,0,0,0
+M. Ritchie Dennis,10,18,5,55,2,3,0,0,2,1
+M. Spielberg Arnold,0,0,0,0,0,0,0,0,0,10
+MICHAEL I. JORDAN,72,100,57,91,19,21,3,22,10,1
+Mahadev Satyanarayanan,38,75,50,227,6,5,1,4,3,25
+Makoto Taiji,17,16,12,34,6,5,1,8,2,1
+Manuel Blum,10,12,12,24,15,10,1,1,1,1
+Marc Andreessen,5,9,5,24,0,0,0,0,1,3
+Margo Seltzer,10,43,19,87,33,41,5,16,1,5
+Mark Giampapa,1,12,9,14,0,0,0,3,3,7
+Mark Trakhtenbrot,1,5,4,3,3,3,0,0,1,0
+Markus Eisenbach,20,0,4,13,0,0,1,2,0,0
+Martin Hellman,130,73,71,232,1,0,0,11,17,10
+Martin M. Deneroff,2,2,1,2,0,0,0,2,0,18
+Martin Schulz,19,41,17,46,14,14,7,8,2,18
+Mary Hall,17,36,24,47,7,2,2,10,0,4
+Massimiliano Fatica,4,10,2,5,1,2,2,0,0,0
+Massimo Bernaschi,18,26,16,32,6,9,2,4,1,0
+Mateo Valero,126,162,169,343,0,1,1,3,7,5
+Mathieu Luisier,14,9,22,39,5,3,3,1,0,0
+Matt Kaufmann,5,36,20,46,9,7,1,2,2,1
+Matthias Bussonnier,1,3,4,6,0,0,0,0,2,0
+Mauro Bisson,1,3,0,3,0,0,1,1,0,0
+Mendel Rosenblum,10,14,13,26,11,8,1,10,0,7
+Michael J. Flynn,39,37,33,84,19,15,1,5,4,27
+Michael J. West,20,73,28,46,4,3,0,2,3,18
+Michael L. Kazar,0,4,1,7,0,1,1,1,0,25
+Michael Norrish,5,37,8,49,13,17,2,8,1,0
+Michael P. Eastwood,8,6,10,12,3,1,0,7,0,0
+Michael Papka,7,5,3,6,7,1,6,4,1,0
+Michael S. Summers,0,0,0,2,0,0,1,0,0,2
+Michael Schmidt,110,115,112,286,1,7,0,8,2,50
+Michael Stonebraker,36,26,30,30,13,15,6,18,3,1
+Michal Politi,0,2,1,6,0,0,0,0,1,0
+Mike Olson,7,6,11,31,2,3,0,1,4,10
+Min Ragan-Kelley,0,1,0,1,0,0,0,0,0,0
+Minsky Marvin,26,41,32,170,10,2,2,1,30,6
+Mitesh Suchak,0,0,0,1,0,0,0,2,0,0
+Mitsuhisa Sato,58,74,38,82,33,58,18,21,8,4
+Mitsuo Yokokawa,2,8,15,37,3,1,5,2,0,0
+Mitsuru Ikei,0,2,1,3,0,0,0,1,0,1
+Miura Kenichi,4,6,9,15,3,4,0,5,0,6
+Miwako Tsuji,1,6,2,2,1,0,3,1,0,0
+"Mohan Chen,",24,13,17,21,0,1,0,2,1,1
+Moler Cleve,35,31,30,68,1,5,1,1,4,11
+Moti Yung,58,101,60,192,133,79,13,24,48,11
+Motoyoshi Kurokawa,0,3,1,7,4,3,2,1,0,0
+Muhannad Bakir,148,179,184,415,7,7,3,10,6,33
+Murali Krishna,1,1,1,3,0,0,0,4,0,0
+N. Srivastava Ashok,6,11,14,21,3,6,0,2,2,5
+Nahrstedt Klara,46,54,42,39,42,43,6,20,3,1
+Naoya Maruyama,1,8,6,12,5,3,5,1,0,0
+Navakanta Bhat,14,27,48,53,14,6,2,1,0,13
+Neil Zaїm,11,0,1,6,0,0,0,0,1,1
+Neophytos Iacovou,0,0,0,0,2,1,0,2,0,0
+Nikolaus Adams,15,74,25,39,14,10,5,2,2,0
+Noriaki Okimoto,5,1,8,8,0,1,0,1,0,0
+Noriyuki Fatatsugi,0,4,2,4,0,0,0,0,0,0
+Nygaard Kristen,1,2,3,3,1,0,0,0,0,0
+O. Evans Bob,0,2,0,4,0,0,0,0,1,2
+Oldfield Homer,0,1,0,3,0,0,0,0,0,1
+Ole-Johan Dahl,8,20,11,40,5,2,0,0,2,0
+Olsen Kenneth,13,20,16,65,1,1,0,2,2,11
+P. Brooks Frederick,5,12,7,40,5,6,0,4,1,0
+P. Thacker Charles,1,3,2,5,2,3,0,1,0,24
+PC5,21,14,24,42,0,0,0,2,2,2
+Panagiotis Hadjidoukas,7,7,3,11,1,2,1,4,0,0
+Pat Hanrahan,106,219,175,312,12,19,13,29,14,87
+Patnaik L.M.,27,62,32,77,9,18,6,3,2,0
+Patterson David,43,68,43,55,8,3,3,14,7,5
+Paul Ivanov,0,11,4,14,0,0,0,0,2,0
+Paul J Resnick,4,3,3,16,0,0,0,1,0,1
+Paul Kent,19,26,11,40,2,1,1,1,5,4
+Paul M. Zimmerman,34,24,43,60,0,0,0,0,0,2
+Paul Maragakis,9,3,9,9,0,0,1,1,0,0
+Paul Mockapetris,4,9,5,33,2,0,2,0,2,0
+Pavlos Vranas,2,5,13,13,3,9,1,2,0,2
+"Pengpeng Zhao,",25,34,35,448,4,6,0,0,0,37
+Peter Bergstrom,8,8,4,59,1,1,1,3,3,1
+Peter J. Denning,86,12,4,50,3,6,2,0,9,0
+Peter M. Kogge,13,33,11,42,19,24,7,9,2,18
+Peter Naur,51,102,20,66,12,13,5,2,2,1
+Peter Parente,1,0,2,9,0,3,0,0,0,6
+Petros Koumoutsakos,31,80,40,90,11,9,3,8,5,2
+Phani Motamarri,7,7,8,5,0,0,0,2,0,0
+Philip Derrin,0,1,1,3,4,1,0,3,0,6
+Philip Heidelberger,11,7,31,43,13,4,1,14,0,11
+Philippe Mulet,2,6,5,15,1,1,2,0,0,1
+Phoha Shashi,10,14,9,15,6,5,3,6,2,0
+Pierre Castéran,2,20,3,24,1,1,0,0,3,0
+Ping Xu,122,154,144,267,4,3,1,12,3,14
+PoPCites,14,35,9,61,27,23,6,3,3,8
+Rafal Kolanski,1,4,1,8,2,2,0,3,0,0
+Raghuram Bindignavle,0,0,0,1,1,1,0,0,0,0
+Rahul Sampath,2,0,3,6,0,0,3,2,0,0
+Raj Reddy,28,16,10,69,6,6,2,1,1,0
+Randy Terbush,1,0,0,1,0,0,0,0,0,0
+Ranjan Das Sunil,0,4,0,8,0,1,0,0,0,0
+Rao Nageswara,19,24,6,11,5,3,0,1,0,1
+Reitsakas Arnols,0,1,0,4,0,0,0,0,0,0
+Remi Lehe,12,9,18,46,1,3,1,2,0,1
+René. H. Poelma,0,5,5,12,0,0,0,0,0,0
+Richard E. Stearns,1,4,4,15,2,2,0,0,1,2
+Richard Larson,22,88,62,169,3,1,0,9,6,9
+Richard R Burton,2,13,7,20,3,1,0,2,0,0
+Richard Stallman,25,96,39,139,1,3,0,0,10,17
+Richard W. Vuduc,0,3,2,3,0,3,1,1,0,0
+Richards Martin,31,67,56,120,3,3,2,2,15,16
+Rio Yokota,1,2,0,3,1,0,0,1,0,0
+Rivi Sherman,2,2,1,9,3,0,0,0,1,5
+Robert (Bob) Harper,4,2,6,7,4,0,0,0,4,3
+Robert Cailliau,4,6,4,17,1,1,0,0,1,0
+Robert E Kahn,3,4,4,11,3,2,0,1,0,0
+Robert E Rudd,12,7,17,20,0,0,2,2,1,9
+Robert E. Kahn,8,14,15,34,4,2,0,1,3,5
+Robert Gerber,16,26,28,68,0,2,1,1,2,33
+Robert Metcalfe,14,42,37,142,0,0,0,1,6,58
+Robert N. Sidebotham,0,3,3,2,0,0,0,2,0,0
+Robert S Boyer,10,15,2,40,1,5,0,0,5,0
+Robert S. Thau,0,1,1,0,0,0,0,0,0,0
+Ron Dror,9,9,12,23,4,1,1,9,0,2
+Ron Soltz,0,2,6,14,0,0,0,0,0,0
+Ronald L. Rivest,37,52,34,122,29,16,3,3,44,8
+Ronald M. Kaplan,4,20,9,31,8,3,0,4,1,14
+Roy T. Fielding,5,5,1,15,2,0,0,1,0,0
+Ryoko Yanai,1,0,0,2,0,1,0,1,0,0
+Ryutaro Himeno,16,36,21,44,11,7,5,3,1,3
+S. Bay John,4,19,3,9,3,7,0,0,1,2
+S. Kilby Jack,1,1,1,4,0,0,0,0,0,63
+S. Trivedi Kishor,6,1,10,9,0,0,0,1,0,3
+S. Yu Philip,111,60,94,70,112,125,12,29,11,62
+Sachchida Nand Tripathi,10,42,7,45,0,0,0,0,0,0
+Sambit Das,11,24,20,35,0,0,0,4,0,5
+Sammet Jean,37,26,14,48,9,5,1,0,1,1
+Sandhu Ravi,5,15,21,10,20,17,6,3,2,1
+Sanghamitra Bandyopadhyay,47,52,80,88,7,8,1,4,6,2
+Sanjay Ghemawat,7,13,10,39,13,9,4,0,0,45
+Sanjeev Arora,22,17,7,18,7,11,1,2,2,1
+Santos Eunice,8,20,22,59,4,14,0,5,0,0
+Satoshi Matsuoka,251,114,89,270,6,1,0,35,1,29
+Scott Devine,3,7,12,20,0,0,0,2,0,17
+Scott Futral,0,0,0,3,1,0,0,1,0,0
+Scott Shenker,60,91,90,216,89,36,6,88,5,5
+Sean McNee,0,2,4,8,5,1,1,6,0,0
+Sergey Brin,7,19,25,50,17,11,1,3,2,39
+Shahram Ghandeharizadeh,19,19,26,48,17,17,2,8,5,3
+Shaowen Su,0,0,0,0,1,1,0,0,0,0
+Shekhar Shashi,10,12,31,31,18,17,2,8,1,0
+Shigenori Fujikawa,3,2,8,10,0,2,1,1,0,2
+Shravan Veerapaneni,51,97,73,280,23,33,18,15,11,12
+Shyong K. Lam,1,2,0,6,4,2,0,7,0,0
+Shyu Mei-Ling,21,36,58,38,32,32,3,14,1,0
+Simon Lam,22,19,17,27,3,11,3,2,0,4
+Simon Peyton Jones,1,40,12,12,29,5,6,26,1,6
+Simon Winwood,1,6,0,13,3,2,0,1,1,0
+Simone Melchionna,9,22,33,11,0,0,4,0,1,0
+Singhal Mukesh,36,18,24,92,16,30,11,6,1,0
+Sitharama Iyengar S.,2,3,8,6,0,0,0,0,1,0
+Snir Marc,29,41,32,124,21,18,5,7,5,4
+Stefan Kral,3,14,1,11,0,2,1,2,0,0
+Stefano Piana,10,9,15,10,0,0,0,1,0,3
+Steffen Schmidt,7,13,12,13,0,0,0,4,0,1
+Stephan Jaure,74,56,59,158,0,1,0,9,8,7
+Steve Northover,0,1,1,2,0,0,0,0,0,0
+Steven K. Esser,0,1,1,0,0,0,0,1,0,0
+Steven Silvester,0,0,1,1,0,0,0,0,0,0
+Stonebraker Michael,19,19,15,17,11,12,4,8,3,0
+Stuart Feldman,8,29,38,80,4,10,0,1,0,12
+Suman Chakraborty,53,70,90,107,0,3,0,2,3,0
+Sunita Sarawagi,28,45,45,88,0,3,0,1,0,0
+Svoboda Antonin,4,13,15,21,2,1,0,0,0,23
+Sylvain Corlay,1,8,1,8,0,0,0,0,2,0
+T. Goodrich Michael,14,34,23,38,27,23,3,9,8,1
+Taisuke Boku,22,27,14,23,9,5,10,8,0,0
+Takahiro Koishi,6,1,8,2,1,1,1,1,0,3
+Takashi Shimokawabe,5,5,2,1,4,0,2,0,0,0
+Takayuki Aoki,24,59,64,125,3,10,7,2,0,48
+Tal Ben-Nun,5,21,7,15,2,1,0,5,0,0
+Tamassia Roberto,24,41,30,87,28,38,5,9,11,0
+Tan Kian-Lee,49,46,78,79,46,62,10,27,4,2
+Tanja Braun,18,17,15,48,1,0,1,2,0,12
+Tardos Eva,19,42,21,46,22,18,0,7,6,0
+Tetsu Narumi,72,194,198,215,8,25,0,8,0,34
+Thierry Coquand,30,65,33,112,13,17,2,6,12,0
+Thomas A. Maier,1,5,5,1,1,0,1,0,1,2
+Thomas Clark,92,100,96,190,5,4,0,1,17,156
+Thomas Kluyver,0,5,4,12,0,0,0,0,3,0
+Thomas Schulthess,17,9,14,28,2,0,3,2,0,0
+Thomas W. Reps,3,9,2,36,0,2,0,2,2,0
+Thomas Y. C. Woo,3,5,4,4,4,10,2,0,1,1
+Thuraisingham Bhavani,8,21,21,13,13,14,2,7,7,2
+Tim Berners-Lee,128,148,87,295,11,10,2,8,9,1
+Timo Schneider,4,8,10,26,2,1,2,7,0,2
+Timothy B. Boykin,3,13,51,39,2,0,2,0,1,2
+"Tingjian Zhang,",3,1,0,6,0,0,0,1,0,1
+Toby Murray,10,45,9,39,13,3,2,5,1,2
+Tomoaki Ishiyama,3,2,2,3,0,0,2,0,0,0
+Tomohiro Takaki,18,16,11,24,1,2,1,0,0,0
+"Torsten Hoefler,",42,76,38,108,27,39,12,32,3,0
+Torvalds Linus,6,41,52,138,3,1,0,0,2,18
+Toshio Endo,11,14,19,38,5,5,5,0,0,46
+Tsuyoshi Hamada,10,11,9,36,2,7,3,2,2,2
+Ullman Jeffrey,9,5,2,11,2,2,0,0,2,6
+Umesh Waghmare,45,48,56,88,3,0,0,2,1,0
+V. Aho Alfred,30,41,20,85,16,5,1,0,26,0
+V. Wilkes Maurice,30,31,2,28,8,1,1,2,1,0
+VLADIMIR VAPNIK,21,50,66,92,10,9,4,2,4,21
+Valentina Salapura,4,6,3,6,2,7,0,2,1,9
+Vernon Austel,0,0,1,6,0,2,0,2,0,2
+Vikram Gavini,23,22,26,26,1,1,0,2,0,0
+Vinton Cerf,11,23,19,49,3,5,0,1,2,3
+Vishal Subramanian,2,2,0,3,0,0,0,1,0,0
+Viswanathan Kumaran,0,4,1,3,0,0,0,0,0,0
+Vitali A Morozov,0,0,0,0,0,0,2,0,0,0
+W. Bemer Robert,7,2,0,0,0,0,0,1,0,0
+W. Dunwell Stephen,0,1,0,0,0,1,0,0,0,3
+W. Finin Timothy,1,4,0,10,4,1,0,0,2,0
+W. Floyd Robert,26,9,9,20,1,2,2,1,0,2
+W. Lampson Butler,8,18,10,35,6,7,2,1,2,23
+W. Lawson Harold,2,5,2,1,0,0,0,0,0,0
+W. Marczynski Romuald,0,0,0,1,0,0,0,0,0,0
+W. Wah Benjamin,4,7,1,4,0,3,0,0,0,1
+Wallach Steve,0,3,0,2,1,0,0,1,0,1
+"Wanwang Yin,",2,2,1,15,1,2,1,1,0,11
+Warren Teitelman,4,6,3,22,0,3,0,0,0,1
+Watanabe Tadashi,33,26,60,97,1,0,1,2,1,59
+Wei Xue,8,10,9,19,0,0,1,3,0,0
+"Wei Xue,",39,63,73,132,0,0,2,6,0,2
+"Weile Jia,",11,2,2,3,0,3,1,1,0,0
+Weimin Zheng,14,28,27,28,10,8,2,9,0,3
+Weiqun Zhang,10,20,21,25,4,7,6,1,0,5
+"Wenqiang Zhang,",37,65,34,140,11,13,2,5,0,1
+Wenzhao Wu,8,14,9,18,1,1,0,1,0,0
+Whitfield Diffie,9,22,10,101,5,7,2,2,6,3
+William Camp,0,1,6,2,0,0,0,0,0,31
+William K. English,1,3,2,0,1,0,0,0,0,16
+Wirth Niklaus,26,77,78,128,3,8,0,0,8,1
+Wolfgang Fichtner,51,66,107,100,23,9,7,20,1,6
+Wu Xindong,35,65,88,115,42,46,7,7,8,3
+Xin (Lucy) Liu,7,8,5,23,0,0,1,0,0,0
